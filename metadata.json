@@ -1,0 +1,6 @@
+{
+  "name": "NusaTrace — KTP Digital Kopi Rakyat",
+  "description": "Prototipe interaktif sistem ketelusuran kopi rakyat berbasis geolocation dan uji tuntas EUDR dari tingkat Gapoktan hingga portal eksportir B2B.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
